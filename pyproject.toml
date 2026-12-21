@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conndensity-lab"
+version = "0.1.0"
+description = "Exact small-case laboratory for the density of connected sets of graphs (arXiv:2612.30373v1)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["conndensity_lab"]
